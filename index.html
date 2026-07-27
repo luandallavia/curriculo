@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Currículo - Luan Dallavia</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      max-width: 1100px;
+      margin: auto;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .sidebar {
+      background: linear-gradient(180deg, #0d1056, #231e7f, #140bbd );
+      color: #ecf0f1;
+      padding: 30px;
+    }
+
+    .sidebar h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    .sidebar p, .sidebar a {
+      font-size: 14px;
+      color: #ecf0f1;
+      text-decoration: none;
+    }
+    .sidebar h2 {
+      font-size: 18px;
+      margin-top: 25px;
+      border-bottom: 1px solid #34495e;
+      padding-bottom: 5px;
+    }
+    .skills span {
+      display: block;
+      background: #34495e;
+      padding: 6px 10px;
+      margin: 5px 0;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    /* Ícones */
+    .icons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 15px;
+      flex-wrap: wrap;
+    }
+    .icons img {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+      transition: transform 0.2s;
+    }
+    .icons img:hover {
+      transform: scale(1.2);
+    }
+
+    .main {
+      padding: 40px;
+    }
+    .main h2 {
+      font-size: 22px;
+      color: #2c3e50;
+      border-bottom: 2px solid #2980b9;
+      padding-bottom: 5px;
+      margin-bottom: 20px;
+    }
+    .main p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .main ul {
+      list-style-type: disc;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+    .job-title {
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    .date {
+      font-size: 13px;
+      color: #7f8c8d;
+    }
+
+    @media print {
+      body {
+        margin: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        font-size: 12px;
+      }
+      @page {
+        size: A4;
+        margin: 7mm;
+      }
+      .container {
+        box-shadow: none;
+        max-width: 100%;
+      }
+      .sidebar {
+        padding: 20px;
+        background: linear-gradient(180deg, #0d1056, #231e7f, #211c7d);
+        color: #fff;
+      }
+      .main {
+        padding: 20px;
+      }
+      img {
+        width: 120px;
+        height: auto;
+        display: block;
+        margin: 0 auto 10px auto;
+      }
+      .main h2 {
+        border-bottom: 1px solid #000;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+      .main p, .main ul {
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      .skills span {
+        font-size: 11px;
+        padding: 4px 8px;
+      }
+      .icons img {
+        width: 22px;
+        height: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <!-- Foto -->
+      <img src="./WhatsApp Image 2026-07-27 at 19.20.49.jpeg" alt="Foto de Luan Dallavia" style="width:240px; height:300px; border-radius:50%; display:block; margin:0 auto 20px auto;">
+
+      <!-- Nome -->
+      <h1 style="text-align:center;">Luan Dallavia</h1>
+
+      <p><strong>Telefone:</strong> <a href="tel:17992801339">17992801339</a></p>
+      <p><strong>Email:</strong> <a href="mailto:luanapdallavia@hotmail.com">luanapdallavia@hotmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/luan-dallavia-72bb1723">linkedin.com/in/luan-dallavia</a></p>
+
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <span>SQL</span>
+        <span>Python (Pandas, NumPy, Matplotlib, Jupyter, oracledb)</span>
+        <span>Excel Avançado</span>
+        <span>Power BI (DAX, modelagem, visuais customizados)</span>
+        <span>HTML, CSS, JavaScript</span>
+        <span>PCM - Planejamento e Controle de Manutenção</span>
+      </div>
+
+      <!-- Ícones das tecnologias -->
+      <div class="icons">
+        <img src="./sql-server.png" alt="SQL" title="SQL">
+        <img src="./python (1).png" alt="Python" title="Python">
+        <img src="./icons8-poder-bi-2021-48.png" alt="Power BI" title="Power BI">
+        <img src="./text.png" alt="HTML" title="HTML">
+        <img src="./css-3.png" alt="CSS" title="CSS">
+        <img src="./java-script.png" alt="JavaScript" title="JavaScript">
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h2>Resumo</h2>
+      <p>
+        Analista de PCM com experiência na gestão de manutenção de agregados elétricos e hidráulicos, incluindo programação de preventivas, gestão de planos de manutenção, pedidos de peças e orçamentos. 
+        Forte atuação em análise de dados: extração, tratamento e modelagem utilizando SQL e Python (Pandas, NumPy, Matplotlib, Jupyter, oracledb), além de automação de relatórios com Excel avançado e construção de dashboards gerenciais em Power BI (DAX). 
+        Responsável por indicadores de manutenção (MTBF, MTTR, Disponibilidade, Custo, Pareto) e relatórios estatísticos de eficiência de agregados. 
+        Estudante de Ciência da Computação, busco oportunidade para aplicar minhas competências em Data Analytics e contribuir para a tomada de decisão estratégica.
+      </p>
+
+      <h2>Experiência Profissional</h2>
+      <div>
+        <p class="job-title">Analista de Controle Automotivo – Usina São Domingos – 07/2019 - atual</p>
+        <ul>
+          <li>Gestão da manutenção de agregados elétricos e hidráulicos, incluindo programação de preventivas e planos de manutenção da frota.</li>
+          <li>Pedidos de peças, orçamentos e solicitação de notas fiscais junto a fornecedores.</li>
+          <li>Desenvolvimento de consultas SQL para extração, tratamento e modelagem de dados de ordens de serviço e equipamentos.</li>
+          <li>Construção de dashboards em Power BI com medidas DAX para indicadores de manutenção (MTBF, MTTR, Disponibilidade, Custo, Pareto).</li>
+          <li>Relatórios estatísticos e probabilísticos sobre trocas e eficiência de agregados.</li>
+          <li>Automação de rotinas de análise em Python (Pandas, NumPy, Openpyxl), incluindo cruzamento de bases e geração de relatórios.</li>
+          <li>Acompanhamento de indicadores de custo de manutenção, propondo ações de otimização e melhoria contínua.</li>
+        </ul>
+      </div>
+
+      <h2>Formação Acadêmica</h2>
+      <p><strong>Ciência da Computação</strong> – Universidade Paulista (UNIP), São José do Rio Preto<br>
+      Status: Cursando (02/2024 - 12/2027)</p>
+    </div>
+  </div>
+</body>
+</html>
